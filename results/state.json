@@ -38,15 +38,15 @@
     "engine": "qd-int8",
     "build": {},
     "metrics": {
-      "load_s": 13.3,
-      "build_s": 12.1,
-      "disk_mb": 1032.0,
+      "load_s": 16.3,
+      "build_s": 10.1,
+      "disk_mb": 637.0,
       "live_rows": 95000,
       "indexed": 95000,
       "segments": 2,
       "status": "green",
-      "mem_mb": 342.3
+      "mem_mb": 444.5
     },
-    "ts": "2026-12-08 18:48:55"
+    "ts": "2026-12-08 18:56:16"
   }
 }
