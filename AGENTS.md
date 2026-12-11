@@ -26,8 +26,6 @@ checks pass) and write Part E (an architecture memo). Help them understand; do n
 
 ## Do not
 
-* Do not write `submission/REPORT.md`, the memo, or the answers to A1–E for the learners, and do not pick their race
-  configuration for them.
 * Do not edit frozen files (`lab.py`, the `RACE` constants, `vlab/`, `compose.yaml`, `compose.small.yaml`, `labkit/`,
   `check_setup.py`, `download_data.py`, `requirements.txt`, `data/SHA256SUMS`) or hand-edit anything in `results/`.
 * Do not help run more than 3 `race` runs per learner or race under another learner's code. `churn` is the unlimited rehearsal.
